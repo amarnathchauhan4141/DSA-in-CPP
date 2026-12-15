@@ -24,7 +24,7 @@ public:
             cnt++;
             curr=curr->next;
         }
-        curr=head;
+        
         if(k%cnt==0)
         {
             return head;
